@@ -3,8 +3,8 @@
   "schemaVersion": 1,
   "title": "Seam Crosser Panorama",
   "categoryId": "minimalist",
-  "slideCount": 2,
-  "aspectRatio": "LANDSCAPE_16_9",
+  "slideCount": 4,
+  "aspectRatio": "STORY_9_16",
   "defaultBackgroundColor": 4279374356,
   "backgroundTextureUrl": null,
   "tags": [],
@@ -12,7 +12,7 @@
   "publishAfter": null,
   "background": {
     "mode": "solid",
-    "solidColor": "#0f0f12",
+    "solidColor": "#01280d",
     "gradient": {
       "start": "#0f0f12",
       "end": "#1a1a2e",
@@ -31,7 +31,7 @@
       "#0f0f12"
     ],
     "texture": {
-      "preset": "none",
+      "preset": "custom",
       "assetUrl": "",
       "opacity": 0.15,
       "overlayOnTop": false
@@ -68,14 +68,14 @@
       "type": "TEXT",
       "x": 40,
       "y": 80,
-      "width": 360,
+      "width": 227,
       "height": 100,
       "rotation": 0,
       "scale": 1,
       "zIndex": 2,
       "opacity": 1,
       "text": "PANORAMIC\nJOURNEY",
-      "textColor": "#ffffff",
+      "textColor": "#38bdf8",
       "fontSize": 28,
       "fontFamily": "Playfair Display",
       "fontWeight": 700,
