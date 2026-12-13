@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-13T05:10:46.791Z",
+  "lastUpdated": "2026-12-13T05:17:24.183Z",
   "cdnBaseUrl": "https://raw.githubusercontent.com/slideflow-studio/templates-cdn/main/",
   "categories": [
     {
@@ -117,6 +117,23 @@
       "publishAfter": null,
       "coverThumbnailUrl": "https://cdn.jsdelivr.net/gh/bs00789/slideflow-templates@main/thumbnails/template_mxlden7a_cover.webp",
       "panoramicPreviewUrl": "https://cdn.jsdelivr.net/gh/bs00789/slideflow-templates@main/thumbnails/template_mxlden7a_panoramic.webp",
+      "enableAutoPanPreview": true,
+      "isNew": true,
+      "isTrending": false
+    },
+    {
+      "id": "template_mxle5v7s",
+      "title": "Seam Crosser Panorama",
+      "categoryId": "minimalist",
+      "slideCount": 3,
+      "aspectRatio": "PORTRAIT_4_5",
+      "thumbnailRelativeUrl": "https://cdn.jsdelivr.net/gh/bs00789/slideflow-templates@main/thumbnails/template_mxle5v7s_cover.webp",
+      "templateJsonRelativeUrl": "templates/template_template_mxle5v7s.json",
+      "tags": [],
+      "isFeatured": false,
+      "publishAfter": null,
+      "coverThumbnailUrl": "https://cdn.jsdelivr.net/gh/bs00789/slideflow-templates@main/thumbnails/template_mxle5v7s_cover.webp",
+      "panoramicPreviewUrl": "https://cdn.jsdelivr.net/gh/bs00789/slideflow-templates@main/thumbnails/template_mxle5v7s_panoramic.webp",
       "enableAutoPanPreview": true,
       "isNew": true,
       "isTrending": false
