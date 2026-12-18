@@ -1,0 +1,93 @@
+{
+  "id": "template_mxsl395b",
+  "schemaVersion": 1,
+  "title": "Seam Crosser Panorama",
+  "categoryId": "minimalist",
+  "slideCount": 3,
+  "aspectRatio": "PORTRAIT_4_5",
+  "defaultBackgroundColor": 4279374356,
+  "backgroundTextureUrl": null,
+  "tags": [],
+  "isFeatured": false,
+  "publishAfter": null,
+  "background": {
+    "mode": "solid",
+    "solidColor": "#0f0f12",
+    "gradient": {
+      "start": "#0f0f12",
+      "end": "#1a1a2e",
+      "angle": 135
+    },
+    "slideColors": [
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12",
+      "#0f0f12"
+    ],
+    "texture": {
+      "preset": "none",
+      "assetUrl": "",
+      "opacity": 0.15,
+      "overlayOnTop": false
+    }
+  },
+  "layers": [
+    {
+      "id": "layer_crossing_1",
+      "type": "IMAGE_PLACEHOLDER",
+      "x": 317,
+      "y": 60,
+      "width": 320,
+      "height": 368,
+      "rotation": -2,
+      "scale": 1,
+      "zIndex": 1,
+      "opacity": 1,
+      "cornerRadius": 6,
+      "borderWidth": 12,
+      "borderColor": "#ffffff",
+      "bottomPadding": 42,
+      "shadowBlur": 24,
+      "shadowOffsetY": 12,
+      "shadowOffsetX": 0,
+      "shadowOpacity": 0.45,
+      "shadowColor": "#000000",
+      "defaultFilter": "warm_vintage",
+      "isLocked": false,
+      "isVisible": true
+    },
+    {
+      "id": "layer_text_title",
+      "type": "TEXT",
+      "x": 40,
+      "y": 80,
+      "width": 360,
+      "height": 100,
+      "rotation": 0,
+      "scale": 1,
+      "zIndex": 2,
+      "opacity": 1,
+      "text": "PANORAMIC\nJOURNEY",
+      "textColor": "#ffffff",
+      "fontSize": 28,
+      "fontFamily": "Playfair Display",
+      "fontWeight": 700,
+      "isBold": true,
+      "isItalic": false,
+      "letterSpacing": 2,
+      "lineHeight": 1.15,
+      "textAlign": "left",
+      "textTransform": "uppercase",
+      "shadowRadius": 0,
+      "shadowColor": "#000000",
+      "isLocked": false,
+      "isVisible": true
+    }
+  ]
+}
